@@ -12,7 +12,7 @@ HUNAR is a full-stack marketplace where artisans can showcase and sell handmade 
   
 - 👤 Buyer & Seller Authentication  
 - 🎨 Artisan Profiles 
-- 🛍️ Product Listings & Categories
+- 🛍️ Product Listings & Categories 
 - ❤️ Wishlist & Shopping Cart
 - 📦 Order Management
 - 🔍 Search & Filters
